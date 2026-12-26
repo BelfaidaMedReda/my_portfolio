@@ -1,34 +1,55 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import CountUp from "react-countup";
-
-const stats = [
-
-    {
-        num:5,
-        text:"Years of programming experience",
-    },
-
-    {
-        num:13,
-        text:"Project completed",
-    },
-
-    {
-        num:4,
-        text:"Technologies mastered",
-    },
-
-    {
-        num:145,
-        text:"Code commits",
-    },
-];
-
-
 
 
 export const Stats = () => {
+  const [commitCount, setCommitCount] = useState(145);
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    fetch("/api/github-commits", { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error("Unable to fetch GitHub commits");
+        }
+        return response.json();
+      })
+      .then((data) => {
+        if (Number.isFinite(data.totalCommits)) {
+          setCommitCount(data.totalCommits);
+        }
+      })
+      .catch((error) => {
+        if (error.name !== "AbortError") {
+          console.error(error);
+        }
+      });
+
+    return () => controller.abort();
+  }, []);
+
+  const stats = [
+    {
+      num: 7,
+      text: "Years of programming experience",
+    },
+    {
+      num: 12,
+      text: "Project completed",
+    },
+    {
+      num: 4,
+      text: "Technologies mastered",
+    },
+    {
+      num: commitCount,
+      text: "Code commits",
+    },
+  ];
+
   return (
     <section className="pt-4 pb-12 xl:pt-0 xl:pb-0">
         <div className="container mx-auto">

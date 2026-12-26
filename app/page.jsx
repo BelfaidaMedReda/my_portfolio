@@ -14,7 +14,7 @@ const Home = () => {
         <div className="flex flex-col xl:flex-row items-center justify-between xl:pt-8 xl:pb-24">
           {/*Text here*/ }
           <div className="text-center xl:text-left order-2 xl:order-none">
-            <span className="text-xl">Computer Science student at Grenoble INP - Ensimag</span>
+            <span className="text-xl">Computer Science Graduate from Grenoble INP - Ensimag</span>
             <h1 className="h1 mb-6">
                 Hello I&apos;m <br/><span className="text-accent">Mohammed Reda Belfaida</span>
             </h1>

@@ -27,7 +27,7 @@ const Photo = () => {
             xl:h-[498px] mix-blend-lighten absolute"
             >
                 <Image
-                    src="/assets/last.png"
+                    src="/assets/pp.png"
                     priority
                     quality={100}
                     fill 

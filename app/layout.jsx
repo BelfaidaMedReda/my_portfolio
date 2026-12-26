@@ -1,4 +1,6 @@
-import {JetBrains_Mono} from "next/font/google";
+import {Inter, JetBrains_Mono} from "next/font/google";
+import "katex/dist/katex.min.css";
+import "highlight.js/styles/github-dark.css";
 import "./globals.css";
 
 //components
@@ -12,6 +14,11 @@ const jetbrainsMono = JetBrains_Mono({
   variable:'--font-jetbrainsMono'
 })
 
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+});
+
 
 export const metadata = {
   title: "Portfolio",
@@ -24,7 +31,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={jetbrainsMono.variable}>
+      <body className={`${jetbrainsMono.variable} ${inter.variable}`}>
         <Header />
         <StairTransition/>
         <PageTransition>{children}</PageTransition>

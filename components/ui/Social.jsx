@@ -1,11 +1,11 @@
 import Link from "next/link"
 
-import {FaGithub,FaLinkedinIn} from "react-icons/fa";
+import {FaGithub, FaLinkedinIn} from "react-icons/fa";
 
 const socials = [
-    {icon: <FaGithub/>,path:"https://github.com/BelfaidaMedReda"},
-    {icon: <FaLinkedinIn/>,path:"https://www.linkedin.com/in/mohammed-reda-belfaida/"}
-
+    {icon: <FaGithub/>, path:"https://github.com/BelfaidaMedReda"},
+    {icon: <FaLinkedinIn/>, path:"https://www.linkedin.com/in/mohammed-reda-belfaida/"}
+    
 ];
 
 

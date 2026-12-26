@@ -1,13 +1,25 @@
 import { Card, CardHeader, CardContent } from '@/components/ui/card';
 import {ScrollArea} from "@/components/ui/scroll-area"
+import Image from "next/image";
 
 {/*item.icon*/}
 const EducationItem = ({ item }) => (
     <Card className="mb-4 overflow-hidden bg-primary text-white">
-      <CardContent className="p-6">
+      <CardContent className="relative p-6">
+        {item.icon && (
+          <div className="absolute right-4 top-4 h-14 w-14 rounded-md bg-white">
+            <Image
+              src={item.icon}
+              alt={`${item.instution || item.compagny} logo`}
+              fill
+              sizes="56px"
+              className="object-contain p-1"
+            />
+          </div>
+        )}
         <div className="flex items-start">
          
-          <div className="flex-grow">
+          <div className="flex-grow pr-16">
             <h3 className="text-xl font-semibold text-white">{item.instution || item.compagny}</h3>
             <p className="text-sm text-gray-400">{item.duration}</p>
             <h4 className="font-medium text-green-400 mt-1">{item.degree}</h4>

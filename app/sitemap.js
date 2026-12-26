@@ -6,6 +6,7 @@ export default function sitemap() {
     "/skills",
     "/resume",
     "/work",
+/*     "/blogs", */
     "/contact"
   ];
 

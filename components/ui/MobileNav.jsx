@@ -27,6 +27,11 @@ const links =[
     },
 
     {
+        name:"blogs",
+        path:"/blogs",
+    },
+
+    {
         name:"contact",
         path:"/contact",
     },

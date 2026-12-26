@@ -1,13 +1,18 @@
 "use client";
-import { FaHtml5, FaCss3,FaJs,FaReact,FaFigma,FaNodeJs,FaJava } from "react-icons/fa";
+import { FaHtml5, FaCss3,FaJs,FaReact, FaNodeJs, FaJava, FaAws } from "react-icons/fa";
 import { Tabs, TabsContent, TabsList,TabsTrigger } from "@/components/ui/tabs";
 import { BsFiletypeSql } from "react-icons/bs";
 import { FaGitAlt } from "react-icons/fa6";
 import { VscVscodeInsiders } from "react-icons/vsc";
+import { PiFileCppFill } from "react-icons/pi";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { motion } from "framer-motion";
 
-import {SiTailwindcss,SiNextdotjs, SiPython,SiC,SiR,SiIntellijidea,SiRstudioide,SiClion,SiPostgresql} from "react-icons/si";
+import 
+    {SiTailwindcss, SiNextdotjs, SiPython,SiC,
+    SiIntellijidea, SiRstudioide, SiClion, SiPostgresql,
+    SiFastapi, SiPytorch, SiLangchain} 
+from "react-icons/si";
 import App from "@/components/ui/EducationCard";
 import AppExp from "@/components/ui/ExperienceCard";
 import { TooltipProvider, TooltipTrigger } from "@radix-ui/react-tooltip";
@@ -28,8 +33,8 @@ const about = {
             fieldValue:"(+33) 7 69 09 71 54",
         },
         {
-            fieldName:"Freelance",
-            fieldValue:"Available",
+            fieldName:"Job availability",
+            fieldValue:"Open to opportunities",
         },
         {
             fieldName:"Email",
@@ -48,13 +53,6 @@ const about = {
 
 
 
-
-    
-
-
-
-
-
 const tools ={
     title:"Tools",
     description:"",
@@ -68,12 +66,12 @@ const tools ={
             name:"IntelliJ",
         },
         {
-            icon:<SiRstudioide/>,
-            name:"RStudio",
-        },
-        {
             icon:<SiClion/>,
             name:"CLion",
+        },
+        {
+            icon:<FaAws/>,
+            name:"AWS",
         },
         {
             icon:<FaGitAlt/>,
@@ -82,6 +80,18 @@ const tools ={
         {
             icon:<SiPostgresql/>,
             name:"PostgreSQL",
+        },
+        {
+            icon:<SiFastapi />,
+            name:"fastAPI",
+        },
+        {
+            icon:<SiPytorch/>,
+            name:"PyTorch",
+        },
+        {
+            icon:<SiLangchain/>,
+            name:"LangChain",
         },
     ]
 
@@ -124,10 +134,6 @@ const tech_stack = {
             name :"Node.js",
         },
         {
-            icon:<SiC/>,
-            name :"C",
-        },
-        {
             icon:<FaJava/>,
             name :"Java",
         },
@@ -136,8 +142,12 @@ const tech_stack = {
             name :"Python",
         },
         {
-            icon:<SiR/>,
-            name :"R",
+            icon:<SiC/>,
+            name :"C",
+        },
+        {
+            icon:<PiFileCppFill/>,
+            name :"C++",
         },
         {
             icon:<BsFiletypeSql/>,
